@@ -30,10 +30,12 @@ game itself, the **title screen** behind the main menu, the **stage pictures** o
 portrait). The **menu fonts** are read from the game's graphics ROM every time it starts. A "PREPARING DATA FROM YOUR ROM" screen shows the progress.
 
 ## Download
-Packages for Windows, macOS (Intel; also runs on Apple Silicon through Rosetta) and Linux are built by GitHub Actions: see the **Releases** page
+Packages for Windows, macOS (10.15 or later, Intel; also runs on Apple Silicon through Rosetta) and Linux are built by GitHub Actions: see the **Releases** page
 (or the *Actions* tab → *Build* → artifacts). macOS/Windows builds are not signed: macOS → right click → Open; Windows → More info → Run anyway.
 
 ## Features
+What changed in each version: [CHANGELOG.md](CHANGELOG.md).
+
 - Main menu (START on the title screen): ARCADE, VERSUS, PRACTICE (infinite life and time), COLOR EDIT, OPTION.
 - VERSUS with stage selection: the seven stages, Goro's Lair and The Pit Bottom included, or RANDOM.
 - Color Edit with live preview: your own colours for every fighter, kept in fades, fatalities and when frozen or electrocuted.
